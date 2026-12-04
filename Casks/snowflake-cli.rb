@@ -2,14 +2,14 @@ cask "snowflake-cli" do
   name "Snowflake CLI"
   desc "A CLI for Snowflake development"
   homepage "https://github.com/snowflakedb/snowflake-cli"
-  version "3.34.0"
+  version "3.35.0"
 
   arch = Hardware::CPU.intel? ? "x86_64" : "arm64"
 
   if Hardware::CPU.intel?
-    sha256 "a77d985cbb6c465eaf01ba85a6bbe9a446b6c3be0e18c35a9cfc9246366e3e7c"
+    sha256 "738c5898929190eca800206799743a91cb2ed95d15f7a4ab702b5b873503fbd9"
   else
-    sha256 "ae205bebda1ff297afd7b6e3d857e5788979cfcf229e22efe17b96c18434ec45"
+    sha256 "4ce921ab4ad197cba85d59a1660343b2676ccd24a4188593fb1b3a03b89aae66"
   end
 
   url "https://sfc-repo.snowflakecomputing.com/snowflake-cli/darwin_#{arch}/#{version}/snowflake-cli-#{version}-darwin-#{arch}.pkg"
